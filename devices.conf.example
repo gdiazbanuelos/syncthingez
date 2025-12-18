@@ -1,0 +1,7 @@
+# Copy to:
+#   ~/.config/syncthing_ez/devices.conf
+
+# Device aliases (NO spaces around '=')
+STEAMDECK="YOUR-STEAMDECK-DEVICE-ID"
+DESKTOP="YOUR-DESKTOP-DEVICE-ID"
+SERVER="YOUR-SERVER-DEVICE-ID"
