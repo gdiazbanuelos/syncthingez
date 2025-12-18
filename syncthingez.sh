@@ -2,13 +2,13 @@
 set -e
 
 # ============================================================
-# syncthing_ez.sh - lightweight Syncthing CLI wrapper
+# syncthingez.sh - lightweight Syncthing CLI wrapper
 # ============================================================
 
 # -------------------------
 # Load user config (device aliases, etc.)
 # -------------------------
-CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/syncthing_ez/devices.conf"
+CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/syncthingez/devices.conf"
 
 if [[ -f "$CONFIG_FILE" ]]; then
   # shellcheck source=/dev/null
